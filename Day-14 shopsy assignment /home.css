@@ -7,11 +7,14 @@
     sans-serif;
 }
 #maincnt {
-  border: 5px solid red;
+  /* border: 5px solid red; */
   background-color: rgb(250, 247, 247);
   width: 100%;
   height: 100vh;
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* margin-bottom: 10%; */
 }
 .navcnt {
   border: 1px solid whitesmoke;
@@ -20,7 +23,7 @@
   height: 18%;
   display: flex;
   justify-content: space-around;
-  margin: 30%;
+  margin-bottom: 0.5%;
 }
 .navitm {
   /* border: 1px solid black; */
@@ -32,7 +35,36 @@
 .navitm img {
   height: 50%;
 }
+#midcnt {
+  border: 1px solid whitesmoke;
+  background-color: white;
+  width: 95%;
+  height: auto;
+}
 
+.home1 {
+  width: 100%;
+  padding: 2px;
+}
+.home1 img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+.cardrow {
+  display: flex;
+  justify-content: space-between;
+  /* gap: 15px; */
+  /* padding: 10px; */
+}
+.home2 {
+  width: 33%;
+}
+.home2 img {
+  width: 100%;
+  height: auto;
+}
 @media (max-width: 728px) {
   .hideon728 {
     display: none;
