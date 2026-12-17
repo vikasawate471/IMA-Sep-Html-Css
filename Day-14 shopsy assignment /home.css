@@ -65,11 +65,11 @@
   width: 100%;
   height: auto;
 }
+
 @media (max-width: 728px) {
   .hideon728 {
     display: none;
   }
-
 }
 @media (max-width: 1080px) {
   .hideon1080 {
