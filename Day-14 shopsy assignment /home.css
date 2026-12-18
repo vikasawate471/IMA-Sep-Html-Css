@@ -72,7 +72,8 @@
 }
 .card{
   width: 24%;
-  
+  height: auto;
+  display: flex;
 
 }
 @media (max-width: 728px) {
