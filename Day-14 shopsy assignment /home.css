@@ -65,7 +65,16 @@
   width: 100%;
   height: auto;
 }
+#productcnt{
+  border: 1px solid yellowgreen;
+  width: 95%;
+  height: auto;
+}
+.card{
+  width: 24%;
+  
 
+}
 @media (max-width: 728px) {
   .hideon728 {
     display: none;
